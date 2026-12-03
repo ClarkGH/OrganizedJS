@@ -20,3 +20,5 @@ Answer: not written yet (pen and paper first)
 function search(nums, target) {
 
 }
+
+module.exports = { search };

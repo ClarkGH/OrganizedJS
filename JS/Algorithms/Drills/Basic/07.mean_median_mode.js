@@ -27,3 +27,5 @@ function median(nums) {
 function mode(nums) {
 
 }
+
+module.exports = { mean, median, mode };

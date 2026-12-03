@@ -16,3 +16,5 @@ After coding: trace "race a car" by hand (write i and j each step), then one edg
 function isPalindrome(s) {
 
 }
+
+module.exports = { isPalindrome };

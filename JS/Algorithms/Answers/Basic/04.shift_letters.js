@@ -51,3 +51,5 @@ function letterShifter (str, num) {
 
   return answer;
 }
+
+module.exports = { letterShifter };

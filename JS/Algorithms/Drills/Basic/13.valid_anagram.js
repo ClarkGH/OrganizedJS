@@ -17,3 +17,5 @@ After coding: trace "rat" / "car" by hand, then one edge case.
 function isAnagram(s, t) {
 
 }
+
+module.exports = { isAnagram };

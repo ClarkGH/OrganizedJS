@@ -16,3 +16,5 @@ After coding: trace 9 by hand, then one edge case.
 function isPrime(num) {
 
 }
+
+module.exports = { isPrime };

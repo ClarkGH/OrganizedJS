@@ -42,3 +42,5 @@ const maxProfit = (prices) => {
     
     return maxVal;
 };
+
+module.exports = { maxProfit };

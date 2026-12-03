@@ -27,3 +27,5 @@ var maximumSubArray = function (nums) {
   return answer;
 
 };
+
+module.exports = { maximumSubArray };

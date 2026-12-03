@@ -18,3 +18,5 @@ After coding: trace "hi hi" / "hi mom" by hand, then one edge case.
 function wordHunt(str1 = '', str2 = '') {
 
 }
+
+module.exports = { wordHunt };

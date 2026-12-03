@@ -53,3 +53,5 @@ function isPrime(num) {
   2. Divisors come in pairs: 36 = 4 * 9, and one of each pair is always at most the square root (6)
   3. So you only need to check divisors up to Math.sqrt(num). (eg. check up to 9 for 97)
 */
+
+module.exports = { isPrime };

@@ -18,3 +18,5 @@ After coding: trace 15 and 10 by hand, then one edge case.
 function fizzbuzz(num) {
 
 }
+
+module.exports = { fizzbuzz };

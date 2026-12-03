@@ -15,3 +15,5 @@ After coding: trace -120 by hand, then one edge case.
 function reverseNum(number) {
 
 }
+
+module.exports = { reverseNum };

@@ -80,3 +80,5 @@ function mode(nums) {
   }
 
 }
+
+module.exports = { mean, median, mode };

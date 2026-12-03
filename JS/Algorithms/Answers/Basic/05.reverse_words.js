@@ -39,3 +39,5 @@ function reverseStr(str) {
 
 // All lower case
 reverseWordsInOrder('do you know the muffin man')
+
+module.exports = { reverseWordsInOrder };

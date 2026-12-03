@@ -15,3 +15,5 @@ After coding: trace [1, 2, 3, 1] by hand, then one edge case.
 function containsDuplicate(nums) {
 
 }
+
+module.exports = { containsDuplicate };

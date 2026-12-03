@@ -16,3 +16,5 @@ After coding: trace "hi mom" by hand, then one edge case.
 function reverseWordsInOrder(str) {
 
 }
+
+module.exports = { reverseWordsInOrder };

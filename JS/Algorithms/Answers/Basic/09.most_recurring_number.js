@@ -35,3 +35,5 @@ function mostRecurringNum(arr){
   }
   return answer;
 }
+
+module.exports = { mostRecurringNum };

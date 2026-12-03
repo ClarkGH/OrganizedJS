@@ -36,3 +36,5 @@ const containsDuplicate = (nums) => {
     
     return answer;
 };
+
+module.exports = { containsDuplicate };

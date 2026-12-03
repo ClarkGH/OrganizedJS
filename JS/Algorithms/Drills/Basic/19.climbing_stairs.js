@@ -16,3 +16,5 @@ edge case.
 function climbStairs(n) {
 
 }
+
+module.exports = { climbStairs };

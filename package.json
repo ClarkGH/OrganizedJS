@@ -3,6 +3,8 @@
   "private": true,
   "scripts": {
     "check": "node scripts/check-syntax.mjs",
+    "test": "node scripts/test-drills.mjs",
+    "test:answers": "node scripts/test-drills.mjs --answers",
     "typecheck": "tsc"
   },
   "devDependencies": {

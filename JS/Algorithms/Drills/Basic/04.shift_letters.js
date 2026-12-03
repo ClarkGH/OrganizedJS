@@ -17,3 +17,5 @@ After coding: trace "Hi Zz" with num = 2 by hand, then one edge case.
 function letterShifter(str, num) {
 
 }
+
+module.exports = { letterShifter };

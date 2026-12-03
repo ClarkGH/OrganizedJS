@@ -31,3 +31,5 @@ function isPalindrome(str) {
 
 isPalindrome('Madam, I\'m Adam');
 isPalindrome('I have no friends');
+
+module.exports = { isPalindrome };

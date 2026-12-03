@@ -15,3 +15,5 @@ After coding: trace "Madam, I'm Adam" by hand, then one edge case.
 function isPalindrome(str) {
 
 }
+
+module.exports = { isPalindrome };

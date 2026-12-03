@@ -43,3 +43,5 @@ const isPalindrome = (s) => {
     
     return true;
 };
+
+module.exports = { isPalindrome };

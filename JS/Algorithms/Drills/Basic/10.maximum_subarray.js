@@ -16,3 +16,5 @@ After coding: trace [-2, 1, -3, 4, -1, 2, 1] by hand, then one edge case.
 function maximumSubArray(nums) {
 
 }
+
+module.exports = { maximumSubArray };

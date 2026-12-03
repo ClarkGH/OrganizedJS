@@ -16,3 +16,5 @@ After coding: trace [3, 2, 4] by hand, then one edge case.
 function twoSum(nums, target) {
 
 }
+
+module.exports = { twoSum };

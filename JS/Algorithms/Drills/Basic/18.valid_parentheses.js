@@ -16,3 +16,5 @@ After coding: trace "([)]" by hand, then one edge case.
 function isValid(s) {
 
 }
+
+module.exports = { isValid };

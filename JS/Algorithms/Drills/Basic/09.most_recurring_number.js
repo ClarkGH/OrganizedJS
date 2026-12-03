@@ -15,3 +15,5 @@ After coding: trace [5, 5, 4, 4, 4] by hand, then one edge case.
 function mostRecurringNum(arr) {
 
 }
+
+module.exports = { mostRecurringNum };

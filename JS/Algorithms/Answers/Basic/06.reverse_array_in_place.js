@@ -25,3 +25,5 @@ function reverseArrInPlace(arr) {
   }
   return arr;
 }
+
+module.exports = { reverseArrInPlace };

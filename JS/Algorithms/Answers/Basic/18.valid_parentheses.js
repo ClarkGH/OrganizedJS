@@ -18,3 +18,5 @@ Answer: not written yet (pen and paper first)
 function isValid(s) {
 
 }
+
+module.exports = { isValid };

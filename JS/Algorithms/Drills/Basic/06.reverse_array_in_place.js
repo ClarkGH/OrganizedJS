@@ -15,3 +15,5 @@ After coding: trace [1, 2, 3] by hand, then one edge case.
 function reverseArrInPlace(arr) {
 
 }
+
+module.exports = { reverseArrInPlace };
