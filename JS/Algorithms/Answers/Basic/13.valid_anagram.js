@@ -1,26 +1,19 @@
 /*
- * Contains Duplicate Walue
- * Given an integer array nums,
- * return true if any value appears at least twice in the array.
- * return false if every element is distinct.
- * Constraints:
- * 1 <= nums.length <= 105
- * -109 <= nums[i] <= 109
- */
-const containsDuplicate = (nums) => {
-    const occuringNumMap = new Map;
-    let answer = false;
-    
-    nums.forEach((num) => {
-        if(occuringNumMap.get(num)) {
-            answer = true;
-        }
-        
-        occuringNumMap.set(num, true);
-    });
-    
-    return answer;
-};
+Valid Anagram (unit 1: hashing)
+
+Given two strings s and t, return true if t is an anagram of s, and false
+otherwise. An anagram uses all the same letters, the same number of times,
+in any order.
+
+s = "anagram", t = "nagaram"  ->  true
+s = "rat",     t = "car"      ->  false
+
+Constraints: 1 <= s.length, t.length <= 5 * 10^4. s and t are lowercase
+letters.
+
+Say out loud first: brute force + Big O, your approach + Big O (time and space).
+After coding: trace "rat" / "car" by hand, then one edge case.
+*/
 
 /*
  * Anagram
@@ -70,30 +63,3 @@ const isAnagram = (s, t) => {
     
     return true;
 };
-
-/*
- * Two Sum
- * Given an array of integers nums and an integer target,
- * return indices of the two numbers such that they add up to target.
- * You may assume that each input would have exactly one solution,
- * and you may not use the same element twice.
- * You can return the answer in any order.
- */
-const twoSum = (nums, target) => {
-    const hashMap = {},
-          answerMap = new Map();
-    
-    let i = 0;
-        
-    while(i < nums.length) {
-        if(typeof answerMap.get(target - nums[i]) === 'number') {
-            return [answerMap.get(target - nums[i]), i];
-        } else {
-            answerMap.set(nums[i], i);
-        }
-        
-        i++;
-    }
-
-    return [];
-}

@@ -28,6 +28,27 @@ Sliding window approach:
 O(n) time, where right visits each character once, and lookups take O(1)
 Space is the same as brute force
 */
-function lengthOfLongestSubstring(s) {
 
-}
+/*
+ * Longest Substring Without Repeating Characters.
+ * Given a string s,
+ * find the length of the longest substring without repeating characters.
+ */
+const lengthOfLongestSubstring = function(s) {
+    let i = 0, j = 0,
+        longestLength = 0,
+        charSet = new Set();
+
+    while(j < s.length) {
+        while (charSet.has(s[j])) {
+            charSet.delete(s[i])
+            i++;
+        }
+
+        charSet.add(s[j]);
+        longestLength = Math.max(longestLength, charSet.size);
+        j++;
+    } 
+    
+    return longestLength;
+};
