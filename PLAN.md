@@ -59,7 +59,7 @@ Rules:
 
 ### Interview practice
 
-Solved problems go in `JS/Algorithms/Answers/Practice/`, one file per category. Each file holds a problem comment and my solution. Timed, no-autocomplete attempts go in `JS/Algorithms/Drills/` first. The categories are ordered by how often they come up.
+Solved problems go in `JS/Algorithms/Answers/Practice/`, one file per category. Each file holds a problem comment and my solution. Timed, no-autocomplete attempts go in `JS/Algorithms/Drills/` first. Each drill has a matching file in `JS/Algorithms/Answers/Drills/` with the same problem plus notes and a solution, so you can try the drill and then check the answer. The categories are ordered by how often they come up.
 
 - [ ] Arrays and hashing ★: done: contains duplicate, valid anagram, two sum. Next: group anagrams, top k frequent, product of array except self, longest consecutive sequence
 - [ ] Two pointers ★: done: valid palindrome, two sum II, 3Sum. Next: container with most water, trapping rain water
