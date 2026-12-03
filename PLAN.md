@@ -59,7 +59,7 @@ Rules:
 
 ### Interview practice
 
-Problems live in `JS/Algorithms/Drills/`, sorted into `Basic/`, `Intermediate/` and `Advanced/` and numbered in the order to do them. Each drill is a problem comment and an empty function. `JS/Algorithms/Answers/` has the same folders and file names, with the same problem plus notes and a solution, so you can try the drill and then check the answer. The topic (unit) is in each file's header. The categories below are ordered by how often they come up.
+Problems live in `JS/Algorithms/Drills/`, sorted into `Basic/`, `Intermediate/` and `Advanced/` and numbered in the order to do them. Each drill is a problem comment and an empty function. `JS/Algorithms/Answers/` has the same folders and file names, with the same problem plus notes and a solution, so you can try the drill and then check the answer. The topic (unit) is in each file's header. The categories below are ordered by how often they come up. If the file doesn't have code, I haven't put the effort into solving itself in a digestable way.
 
 - [ ] Arrays and hashing ★: done: contains duplicate, valid anagram, two sum. Next: group anagrams, top k frequent, product of array except self, longest consecutive sequence
 - [ ] Two pointers ★: done: valid palindrome, two sum II, 3Sum. Next: container with most water, trapping rain water
