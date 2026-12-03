@@ -29,7 +29,7 @@ function mostRecurringNum(arr){
 
   for (let num in numMap) {
     if (numMap[num] > answerFrequency) {
-      answer = num;
+      answer = Number(num);
       answerFrequency = numMap[num];
     }
   }
