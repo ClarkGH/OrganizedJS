@@ -64,3 +64,5 @@ function threeSumClosest(nums, target) {
 
   return closestSum;
 }
+
+module.exports = { threeSumClosest };

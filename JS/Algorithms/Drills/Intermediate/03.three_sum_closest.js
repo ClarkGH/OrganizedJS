@@ -16,3 +16,5 @@ After coding: trace the example above by hand, then one edge case.
 function threeSumClosest(nums, target) {
 
 }
+
+module.exports = { threeSumClosest };

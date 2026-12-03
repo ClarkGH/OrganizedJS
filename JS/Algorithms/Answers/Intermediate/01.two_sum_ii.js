@@ -46,3 +46,5 @@ const twoSum = (numbers, target) => {
         }
     }
 };
+
+module.exports = { twoSum };

@@ -51,3 +51,5 @@ const threeSum = (nums) => {
     
     return answerSet;
 };
+
+module.exports = { threeSum };

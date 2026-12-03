@@ -18,3 +18,5 @@ After coding: trace [-1, 0, 1, 2, -1, -4] by hand, then one edge case.
 function threeSum(nums) {
 
 }
+
+module.exports = { threeSum };

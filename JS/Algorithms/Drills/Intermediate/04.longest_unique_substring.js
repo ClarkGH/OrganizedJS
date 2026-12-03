@@ -16,3 +16,5 @@ After coding: trace "pwwkew" by hand, then one edge case.
 function lengthOfLongestSubstring(s) {
 
 }
+
+module.exports = { lengthOfLongestSubstring };

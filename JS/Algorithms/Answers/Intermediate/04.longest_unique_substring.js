@@ -52,3 +52,5 @@ const lengthOfLongestSubstring = function(s) {
     
     return longestLength;
 };
+
+module.exports = { lengthOfLongestSubstring };

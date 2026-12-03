@@ -18,3 +18,5 @@ After coding: trace [2, 7, 11, 15] with target 18 by hand, then one edge case.
 function twoSum(numbers, target) {
 
 }
+
+module.exports = { twoSum };
