@@ -36,22 +36,6 @@ pnpm test Basic        # test a whole level
 pnpm test              # test every drill
 ```
 
-Drills you haven't done yet will fail, that's expected. Test the one you're working on.
+Drills you haven't started (the function is still empty) are skipped and listed, so you only see results for the ones you've tried.
 
 No install needed, it uses Node's built-in test runner. Keep the `module.exports` line at the bottom of the drill, that's how the test finds your function.
-
-## Want to help?
-
-- Feel free to raise issues or nitpick
-- If something is confusing, don't hesitate to point it out 
-- Before opening a PR, run `pnpm check` to make sure every lesson file still parses (no install needed)
-- Keep in mind that this is in the draft writing stage and there's currently a year or two of work left for content completion.
-
-## TODO:
-
-1. Formalize format
-2. Finish Basics section
-3. Finish Intermediate section
-4. Finish Advanced section
-5. Create problems (Homework) for each lesson
-6. Explain what continue does and where to use it
