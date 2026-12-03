@@ -28,12 +28,15 @@ Practice problems live in `JS/Algorithms/`, split into `Basic/`, `Intermediate/`
 
 Each problem's comment lists examples, constraints, and what to say out loud before you start coding, the same as you would in an interview.
 
-Some drills have tests in `JS/Algorithms/Tests/` (more on the way). Write your answer in the drill file, then run:
+Every drill has tests in `JS/Algorithms/Tests/`. Write your answer in the drill file, then run:
 
 ```
 pnpm test fizzbuzz     # test one drill (any part of the file name works)
-pnpm test              # test every drill that has tests
+pnpm test Basic        # test a whole level
+pnpm test              # test every drill
 ```
+
+Drills you haven't done yet will fail, that's expected. Test the one you're working on.
 
 No install needed, it uses Node's built-in test runner. Keep the `module.exports` line at the bottom of the drill, that's how the test finds your function.
 
