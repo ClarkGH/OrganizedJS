@@ -155,34 +155,26 @@ Practice problems for these go in `JS/Algorithms/Drills/` and `JS/Algorithms/Ans
 - `pnpm typecheck` fails with "No inputs were found" until the first `.ts` file exists in `TS/`. That's expected.
 - Lessons that use Node APIs (`fs`, `path`) will need `@types/node`, plus `"node"` added to `types` in tsconfig.
 
+Each topic has a placeholder `lesson1.ts` listing what to cover. Clark writes the lessons, then we review them together.
+
 ### TS/Basics
 
-- [ ] annotations vs inference
-- [ ] arrays, tuples, and object types with optional properties
-- [ ] union types and narrowing ★
-- [ ] `interface` vs `type` ★
-- [ ] typing functions: parameters, return types, overloads
+- [ ] Runtime: types vanish at runtime, `as`, enum and namespace ★
+- [ ] StructuralTyping: shapes not names, excess property checks, branded types ★
+- [ ] Inference: annotate vs. infer, widening, literal types, `as const`
+- [ ] BuildingBlocks: objects, arrays vs. tuples, `readonly`, optional vs. `undefined`, `Record`
+- [ ] SpecialTypes: `any` vs. `unknown` vs. `never`, `void` vs. `undefined` ★
 
 ### TS/Intermediate
 
-- [ ] generics ★
-- [ ] utility types: `Partial`, `Pick`, `Omit`, `Record`, `ReturnType`
-- [ ] discriminated unions ★
-- [ ] `unknown` vs `any` vs `never`
-- [ ] type guards and assertion functions
-- [ ] `satisfies`
-- [ ] why a union of literals beats `enum` (`enum` won't run under Node's type stripping, which makes a good demo)
+- [ ] Narrowing: unions, intersections, control flow, type predicates, assertion functions ★
+- [ ] TypeVsInterface: declaration merging, `extends` vs. `&` ★
+- [ ] FunctionTypes: overloads, `this`, optional and rest parameters, assignability
+- [ ] Generics: constraints, defaults, inference, when not to use them ★
+- [ ] TypeOperators: `keyof`, `typeof` on types, indexed access, utility types
 
 ### TS/Advanced
 
-- [ ] conditional types and `infer`
-- [ ] mapped types
-- [ ] template literal types
-- [ ] writing a `.d.ts` file for an untyped JS module
-- [ ] `tsconfig` strict flags: what each one catches
-
-### Port reps
-
-- [ ] Port `DoubleLinkedList.js` to TS
-- [ ] Port `binaryTree.js` to TS with generics
-- [ ] Port one Promises lesson to TS (typing async code)
+- [ ] TypeLevel: conditional types, `infer`, mapped types, template literal types
+- [ ] Unsoundness: where TypeScript is wrong on purpose
+- [ ] Config: strict flags, `.d.ts` files and `@types`, `satisfies`
