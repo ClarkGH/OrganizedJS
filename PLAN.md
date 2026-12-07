@@ -78,6 +78,27 @@ Problems live in `JS/Algorithms/Drills/`, sorted into `Basic/`, `Intermediate/` 
 - [ ] 2D dynamic programming: unique paths, longest common subsequence
 - [ ] Advanced graphs, bit manipulation, math and geometry: only if a company's interview needs them
 
+### Everyday JS from memory
+
+Short reps of the everyday code that fades when an AI writes it for you. A rep is 15–20 minutes, no AI and no googling. When you blank, write down what you blanked on: that's the next rep. Get a review after, not during.
+
+Lessons to write for it:
+
+- [ ] `JS/Intermediate/ES2015/Async Functions/lesson2.js`: async/await vs `.then`, side by side ★
+- [ ] `JS/Advanced/Nodejs/Scraping/lesson1.js`: fetch, parse, select, handle what's missing
+
+Reps (do each from a blank file until it's boring):
+
+- [ ] Fetch a URL, check `res.ok`, read the body; failures exit with a clear message ★
+- [ ] Rewrite one async function as a `.then` chain, and back ★
+- [ ] Scrape a table: rows → objects, missing cells → `null`, relative links → absolute
+- [ ] Parse HTML in the browser with `DOMParser` and `querySelectorAll`
+- [ ] `Promise.all` vs `Promise.allSettled` on a mix of good and bad URLs
+- [ ] `map` / `filter` / `reduce` / `Object.groupBy` on an array of objects ★
+- [ ] Read a JSON file with `fs/promises`, change it, write it back
+- [ ] Event delegation on a list: one listener, find the clicked item ★
+- [ ] Debounce a search input ★
+
 ## Phase 1: Basics gaps
 
 - [ ] `JS/Basics/Conditionals/lesson1.js`: `if` / `else if` / `else`
