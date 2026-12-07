@@ -1,7 +1,5 @@
 // Node.js: scraping a web page
 // Not written yet. To cover:
-// - text cleanup: trim, entities (&amp;), "$1,249.00" → 1249
-// - relative links → absolute: new URL(href, base)
 // - missing cells → null, not a crash
 // - non-200 responses and network failures: a clear error, not a stack trace
 // - be polite: robots.txt, rate limits, terms of use
@@ -46,15 +44,45 @@
  * You have to opt in (runScripts: "dangerously"). Without that, it's a DOM with no JS running.
  */
 
+// 3. Selecting (part of parsing, but big enough to get its own step)
+
 /**
  * Parsing Selectors: 
  * 
- * RegEx only scans flat objects.
+ * RegEx only scans flat strings.
  * 
  * 1. Browser: document.querySelectorAll('table.prices td.price')
  * 2. Cheerio: $('table.prices td.price')
  * 3. jsdom: dom.window.document.querySelectorAll('table.prices td.price')
  */
+
+/**
+ * Relative Links:
+ * 
+ * HTML may contain different link formats.
+ * 
+ * 1. Root-relative: "/pizzas/special/peppertony"
+ * 2. Path-relative: "peppertony.html"
+ * 3. Protocol-relative: Uses the same protocol as host "//peppertony.com/pizzas/special/peppertony"
+ * 4. Absolute: Contains its own protocol and domain. "https://peppertony.com/pizzas/special/peppertony"
+ * 
+ * To avoid complicated and buggy string manipution and to avoid getting back broken URLs, use: 
+ * new URL(href, base) 
+ * 
+ * Always check for protocol, or you'll potentally scrape unintended mail-to and telephone protocols.
+ * 
+ * Be Careful. Some anchor tags miss href attributes, new URL(undefined, baseURL) will append undefined to the base URL.
+ * 
+ * EX: Devs frequently decide to make anchor tags button instead of using a button
+ * 
+ * The example is a code smell, but it is done often. If you're scraping, watch out.
+ * Review accessibility if clarity is needed.
+ */
+
+// Returns a URL Object with href https://google.com/search
+new URL('/search', 'https://google.com')
+
+// 4. Data Massaging (Arguably where most of the work usually is)
 
 /**
  * Text Clean-up
