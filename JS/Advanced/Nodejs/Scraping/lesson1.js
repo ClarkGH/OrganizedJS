@@ -55,3 +55,18 @@
  * 2. Cheerio: $('table.prices td.price')
  * 3. jsdom: dom.window.document.querySelectorAll('table.prices td.price')
  */
+
+/**
+ * Text Clean-up
+ * 
+ * Look out for:
+ * 
+ * 1. White-space
+ * 2. HTML Entities (&nbsp;, &amp;, etc..)
+ * 3. Formatting strings into numbers
+ * 
+ * Exercise:
+ * 
+ * If a table cell contains "$1,249.00\u00A0(Sale)" and another contains "Call for price".
+ * If you strip everything except digits and dots, what happens to "Call for price" if you don't check for an empty string before calling Number()?
+ */
