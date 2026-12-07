@@ -1,8 +1,4 @@
 // Node.js: scraping a web page
-// Not written yet. To cover:
-// - missing cells → null, not a crash
-// - non-200 responses and network failures: a clear error, not a stack trace
-// - be polite: robots.txt, rate limits, terms of use
 
 /**
  * There are four steps in scraping
@@ -13,6 +9,13 @@
  */
 
 //  1. Fetching
+/** 
+ * Be Polite!
+ * 
+ * Read the terms of use, read the robots.txt, and check rate limits before scraping ANYONE ELSE's data.
+ */
+
+
 /**
  * 1. Fetch: Since Node 18+, fetch is standard in the API. Simple, but does not throw error codes for you unless there's a network failure.
  * Gives you more control with potentially more complexity in decision trade-offs.
@@ -26,6 +29,25 @@
  * The page is loaded, the javascript has run, and the headless browser has the final rendered HTML.
  * Great for scraping from SPAs that don't render on the server-side or pages behind interactive logins.
  * They are slower and bulkier in-comparison to other web fetching methods.
+ */
+
+/**
+ * Network Failures and non-200 responses
+ * 
+ * Network railures, where the request never met the server.
+ * Your wifi is gone, the DNS can't find domains, the server rejects you, or there's a timeout.
+ * Fetch will reject the promise and throw an ugly type error that hide the failure reason inside error.cause.
+ * By default, fetch can wait a long time. Passing an abort signal will allow you to fail fast and clear any timeout errors instead of hanging.
+ * 
+ * Non-200 responses, where the server looked out the window, saw you, and locked the entryways. All you hear is a number.
+ * 
+ * You get a status, headers and an error page as the body"
+ * 404 (Not Found)
+ * 403 (Forbidden — often means the site blocked your scraper)
+ * 429 (Too Many Requests — you hit a rate limit)
+ * 500 / 503 (Server Error / Temporarily Unavailable)
+ * 
+ * Fetch will resolve normally if you don't handle. Check response.ok and handle accordingly.
  */
 
 // 2. Parsing
@@ -82,6 +104,29 @@
 // Returns a URL Object with href https://google.com/search
 new URL('/search', 'https://google.com')
 
+/**
+ * Missing Cells and null values
+ * 
+ * When nothing matches, your selector determines what returns.
+ * 1. Browser/jsdom (querySelector): Returns null.
+ * 2. Cheerio ($selector): returns an empty collection
+ * 
+ * Even when a library doesn't crash, returning "" or undefined can corrupt your data quietly.
+ * On an empty Cheerio collection, .text() returns "" and .attr('href') returns undefined. No error either way.
+ * 
+ * When extracting rows, you need to defend against 3 failure points.
+ * 1. Container or Cell being undefined
+ * 2. Attributes being undefined
+ * 3. Text existing but being invalid data (ex. trying to convert characters to numbers)
+ * 
+ * Guard the element lookup, use optional chaining. Normalize "empty" to null.
+ * Wrap risky parsers, a small helper function that returns null on invalid input goes a long way.
+ * try/catch only covers parsers that throw (JSON.parse, new URL without a base).
+ * Number() and parseFloat() never throw: junk gives NaN. Check for "" and Number.isNaN() yourself.
+ *
+ * Skip structural junk rows early.
+ */
+
 // 4. Data Massaging (Arguably where most of the work usually is)
 
 /**
@@ -97,4 +142,21 @@ new URL('/search', 'https://google.com')
  * 
  * If a table cell contains "$1,249.00\u00A0(Sale)" and another contains "Call for price".
  * If you strip everything except digits and dots, what happens to "Call for price" if you don't check for an empty string before calling Number()?
+ */
+
+/**
+ * Data Massaging
+ * 
+ * Not every shoe fits every foot. Often you'll need to scrape and combine or re-draw data. This is one of those things that requires repetitions, like the gym.
+ * You can have AI do it for you, but what do you learn?
+ * 
+ * Homework: 
+ * 1. Create a google sheet, publish it (File → Share → Publish to web), parse the data, and print it out in a CSV.
+ * A plain share link opens the editor, which renders with JavaScript, so a parser sees almost nothing.
+ * 2. Add two integers to parse and do math with. Render that in a new cell in the CSV.
+ * 3. Create a runner that scrapes weather data from a website, rather than an API.
+ * First, check the site's robots.txt and terms of use. Many weather sites don't allow scraping. There should be many hobby apps hosted that will.
+ * Log the day, the time ran, the temperature, the humidity, and the location.
+ * Each time you run, it will write each of those to a column in a row. Each run will own its own row.
+ *
  */
