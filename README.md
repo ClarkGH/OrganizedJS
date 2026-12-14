@@ -39,3 +39,10 @@ pnpm test              # test every drill
 Drills you haven't started (the function is still empty) are skipped and listed, so you only see results for the ones you've tried.
 
 No install needed, it uses Node's built-in test runner. Keep the `module.exports` line at the bottom of the drill, that's how the test finds your function.
+
+## TypeScript (in progress)
+
+`TS/` is split into `Basics/`, `Intermediate/` and `Advanced/`, one folder per topic. Each topic's `lesson1.ts` lists what it will cover until the lesson is written.
+
+- Run a lesson with `node <file>.ts`. Node strips the types and runs the rest.
+- Run `pnpm install` once, then `pnpm typecheck` to check every TS lesson.

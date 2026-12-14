@@ -14,7 +14,7 @@ What's left to write, in the order I'm writing it. Each checkbox is one rep: one
 
 ## Lesson format
 
-This covers README TODO #1, "Formalize format". It's the layout most lessons already use.
+It's the layout most lessons already use.
 
 ```js
 // <Topic>: <Subtopic>
@@ -46,10 +46,10 @@ Rules:
 
 ## Phase 0: Finish what's already promised
 
-- [x] `JS/Basics/Loops/lesson2.js`: for loops (the file is only a title right now)
+- [x] `JS/Basics/Loops/lesson2.js`: for loops
 - [ ] `JS/Basics/Loops/lesson3.js`: `while` and `do...while`
 - [ ] `JS/Basics/Loops/lesson4.js`: `for...of` vs `for...in`
-- [ ] `JS/Basics/Loops/lesson5.js`: `break` and `continue` (closes README TODO #6)
+- [ ] `JS/Basics/Loops/lesson5.js`: `break` and `continue`
 - [ ] `JS/Basics/Functions/lesson3.js`: anonymous vs declared functions, parameters (the TODO in Functions/lesson1)
 - [ ] `JS/Intermediate/Inheritence/Prototypical/lesson2.js`: the prototype chain ★ (promised as "next lesson")
 - [ ] `JS/Intermediate/Inheritence/Classical/lesson1.js`: constructor functions, then `Object.create`, then `class` with `extends` and `super` (also closes the TODO in Objects/lesson6)
@@ -65,7 +65,7 @@ Problems live in `JS/Algorithms/Drills/`, sorted into `Basic/`, `Intermediate/` 
 - [ ] Two pointers ★: done: valid palindrome, two sum II, 3Sum. Next: container with most water, trapping rain water
 - [ ] Sliding window ★: done: best time to buy and sell stock, longest substring without repeating characters. Next: longest repeating character replacement, minimum window substring
 - [ ] Stack ★: valid parentheses, min stack, daily temperatures
-- [ ] Binary search: plain binary search, search in rotated sorted array, Koko eating bananas
+- [ ] Binary search: done: plain binary search. Next: search in rotated sorted array, Koko eating bananas
 - [ ] Linked list: reverse, merge two sorted, detect a cycle, LRU cache
 - [ ] Trees ★: max depth, invert, validate BST, level order, lowest common ancestor
 - [ ] Heaps: kth largest, merge k sorted lists (write the heap by hand; JS doesn't have one)
@@ -78,6 +78,8 @@ Problems live in `JS/Algorithms/Drills/`, sorted into `Basic/`, `Intermediate/` 
 - [ ] 2D dynamic programming: unique paths, longest common subsequence
 - [ ] Advanced graphs, bit manipulation, math and geometry: only if a company's interview needs them
 
+Drills waiting on answers: Basic 18–19, Intermediate 05–09, and the Advanced set (LRU cache, course schedule order, merge k sorted, edit distance, promise pool, deep clone).
+
 ### Everyday JS from memory
 
 Short reps of the everyday code that fades when an AI writes it for you. A rep is 15–20 minutes, no AI and no googling. When you blank, write down what you blanked on: that's the next rep. Get a review after, not during.
@@ -85,7 +87,7 @@ Short reps of the everyday code that fades when an AI writes it for you. A rep i
 Lessons to write for it:
 
 - [ ] `JS/Intermediate/ES2015/Async Functions/lesson2.js`: async/await vs `.then`, side by side ★
-- [ ] `JS/Advanced/Nodejs/Scraping/lesson1.js`: fetch, parse, select, handle what's missing
+- [ ] `JS/Advanced/Nodejs/Scraping/lesson1.js`: fetch, parse, select, handle what's missing (written 2026-12-10, waiting on review)
 
 Reps (do each from a blank file until it's boring):
 
@@ -145,7 +147,7 @@ Reps (do each from a blank file until it's boring):
 
 These go in year folders, the same way `ES2015/` works.
 
-- [ ] `ES2020+`: `Promise.allSettled` / `Promise.any`, top-level `await`, `structuredClone`, `.at()`
+- [ ] `ES2020+`: `Promise.allSettled` / `Promise.any` (placeholder: `JS/Intermediate/Promises/lesson5.js`), top-level `await`, `structuredClone`, `.at()`
 - [ ] `ES2023`: `toSorted` / `toReversed` / `toSpliced` / `with` (the non-mutating versions of Arrays/lesson3–4)
 - [ ] `ES2024`: `Object.groupBy`, `Promise.withResolvers`
 - [ ] `ES2025` [VERIFY which year these landed]: Set methods (`union`, `intersection`, …) and iterator helpers
@@ -173,7 +175,6 @@ Practice problems for these go in `JS/Algorithms/Drills/` and `JS/Algorithms/Ans
 - [x] `TS/package.json` sets `"type": "module"`, so TS lessons are ES modules. The JS lessons aren't affected.
 - [x] Added a `"typecheck": "tsc"` script. `pnpm check` skips `.ts` files on purpose: `node --check` doesn't strip types.
 - Run lessons with `node <file>.ts`. Node 26 strips the types and runs what's left.
-- `pnpm typecheck` fails with "No inputs were found" until the first `.ts` file exists in `TS/`. That's expected.
 - Lessons that use Node APIs (`fs`, `path`) will need `@types/node`, plus `"node"` added to `types` in tsconfig.
 
 Each topic has a placeholder `lesson1.ts` listing what to cover. Clark writes the lessons, then we review them together.
