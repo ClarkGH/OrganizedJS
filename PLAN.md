@@ -181,10 +181,10 @@ Each topic has a placeholder `lesson1.ts` listing what to cover. Clark writes th
 
 ### TS/Basics
 
+- [ ] BuildingBlocks: objects, arrays vs. tuples, `readonly`, optional vs. `undefined`, `Record` (priority: tuples tripped me up in Advent of Code day 3)
 - [ ] Runtime: types vanish at runtime, `as`, enum and namespace ★
 - [ ] StructuralTyping: shapes not names, excess property checks, branded types ★
 - [ ] Inference: annotate vs. infer, widening, literal types, `as const`
-- [ ] BuildingBlocks: objects, arrays vs. tuples, `readonly`, optional vs. `undefined`, `Record`
 - [ ] SpecialTypes: `any` vs. `unknown` vs. `never`, `void` vs. `undefined` ★
 
 ### TS/Intermediate
