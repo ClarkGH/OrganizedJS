@@ -48,4 +48,24 @@ function groupAnagrams(strs) {
   return answer;
 }
 
-module.exports = { groupAnagrams };
+// Not my solution, the only way you'll know this in an interview is if you practiced this algorithm and any SMART interviewer will notice
+// Counting version: O(n·m) time, O(n·m) space. Same Map, but the key is the
+// 26 letter counts instead of the sorted word, so there's no m log m sort.
+function groupAnagramsByCount(strs) {
+  const lookup = new Map();
+
+  strs.forEach(str => {
+    const counts = new Array(26).fill(0);
+    for (const ch of str) counts[ch.charCodeAt(0) - 97]++;
+    // The separator matters: without it, counts [1, 11] and [11, 1] both join to "111".
+    const key = counts.join(',');
+
+    if (!lookup.has(key)) lookup.set(key, []);
+
+    lookup.get(key).push(str);
+  });
+
+  return [...lookup.values()];
+}
+
+module.exports = { groupAnagrams, groupAnagramsByCount };
