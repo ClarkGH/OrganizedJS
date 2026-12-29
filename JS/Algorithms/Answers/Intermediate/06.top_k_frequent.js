@@ -50,4 +50,24 @@ function topKFrequent(nums, k) {
     return answer;
 }
 
-module.exports = { topKFrequent };
+// NOT MY SOLUTION
+// Bucket version: O(n) time, O(n) space. A count is between 1 and n, so the
+// count itself can be an array index; walking the buckets top-down replaces the sort.
+function topKFrequentBuckets(nums, k) {
+    const counts = new Map();
+    nums.forEach((num) => counts.set(num, (counts.get(num) ?? 0) + 1));
+
+    const buckets = Array.from({ length: nums.length + 1 }, () => []);
+    counts.forEach((count, num) => buckets[count].push(num));
+
+    const answer = [];
+    for (let count = buckets.length - 1; count > 0 && answer.length < k; count--) {
+        for (const num of buckets[count]) {
+            answer.push(num);
+            if (answer.length === k) break;
+        }
+    }
+    return answer;
+}
+
+module.exports = { topKFrequent, topKFrequentBuckets };
