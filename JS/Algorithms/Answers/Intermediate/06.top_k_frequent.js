@@ -16,8 +16,38 @@ After coding: trace [1, 1, 1, 2, 2, 3], k = 2 by hand, then one edge case.
 
 Answer: not written yet (pen and paper first)
 */
-function topKFrequent(nums, k) {
 
+/** Frequency Hashmap O(nlogn) worst case if k = n
+ * 1. Iterate through arr
+ * 2. arr value is the key, frequency is the value
+ * 3. Iterate through the map
+ * 4. Store k amount of the keys with the largest frequencies to answer array
+ * 5. Return answer array
+*/
+
+// Hashmap soln.
+function topKFrequent(nums, k) {
+    if (k < 1) return [];
+
+    const lookup = new Map();
+
+    nums.forEach((num) => {
+        if (lookup.has(num)) {
+            lookup.set(num, lookup.get(num) + 1);
+        } else {
+            lookup.set(num, 1);
+        }
+    });
+
+    // Create key-value tuples nested in an array
+    const sortedLookup = [...lookup.entries()].sort((a, b) => b[1] - a[1]);
+    const answer = [];
+
+    for (let i = 0; i < k; i++) {
+        answer.push(sortedLookup[i][0]);
+    }
+
+    return answer;
 }
 
 module.exports = { topKFrequent };
